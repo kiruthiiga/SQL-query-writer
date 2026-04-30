@@ -120,20 +120,7 @@ at the top of `tools.py` to your filename. The Schema Expert agent will pick up 
 
 ---
 
-## Optional: Regenerate the Pitch Deck
-
-The repo includes a small script that builds a PowerPoint pitch deck from a fixed outline:
-
-```bash
-pip install python-pptx
-python build_deck.py
-```
-
-This produces `SQL_Analyst_Pitch.pptx` in the project root.
-
----
-
-## Troubleshooting
+## Known errors
 
 - **`ModuleNotFoundError`** — re-run `pip install -r requirement.txt`.
 - **Port 5000 already in use** — change the port at the bottom of `app.py`:

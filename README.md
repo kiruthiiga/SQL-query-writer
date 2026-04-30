@@ -1,5 +1,4 @@
-# SQL-query-writer
-# SQL Business Analyst (Multi-Agent)
+# SQL Query Writer (Multi-Agent)
 
 A small FastAPI app that turns a natural-language question into a SQL query, runs it against a local SQLite database (`employee.db`), and returns a friendly narrative answer. The agent workflow is orchestrated with LangGraph and powered by Google Gemini.
 

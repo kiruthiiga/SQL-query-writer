@@ -34,8 +34,8 @@ The app handles the rest — schema lookup, SQL generation, execution, and a pla
 1. **Clone the project**
 
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo>
+   git clone https://github.com/kiruthiiga/SQL-query-writer.git
+   cd SQL-query-writer
    ```
 
 2. **(Optional) Create a virtual environment**
@@ -50,12 +50,6 @@ The app handles the rest — schema lookup, SQL generation, execution, and a pla
 
    ```bash
    pip install -r requirement.txt
-   ```
-
-   If you also want to regenerate the pitch deck, install `python-pptx`:
-
-   ```bash
-   pip install python-pptx
    ```
 
 4. **Set your Gemini API key**
